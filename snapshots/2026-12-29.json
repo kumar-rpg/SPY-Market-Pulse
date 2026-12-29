@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-29",
+  "entries": [
+    {
+      "fired_at_et": "2026-12-29T15:41:26.529077-05:00",
+      "phase": "session",
+      "checkpoint_label": "15:41 ET checkpoint",
+      "basket": {
+        "SPY": {
+          "last": 736.26,
+          "chg_pct": -0.321
+        },
+        "QQQ": {
+          "last": 674.73,
+          "chg_pct": -0.579
+        },
+        "DIA": {
+          "last": 504.01,
+          "chg_pct": 0.005
+        },
+        "IWM": {
+          "last": 266.36,
+          "chg_pct": -0.318
+        },
+        "VIXY": {
+          "last": 17.01,
+          "chg_pct": 0.621
+        }
+      },
+      "market_composite": {
+        "direction": "DOWN",
+        "score": 0.1,
+        "note": "1/4 of SPY/QQQ/DIA/IWM positive, VIXY up"
+      },
+      "portfolio": {
+        "equity": 5573.35,
+        "cash": 5573.35,
+        "portfolio_value": 5573.35,
+        "day_change": 0.0,
+        "day_change_pct": 0.0,
+        "positions": []
+      },
+      "intraday_trend": {
+        "insufficient_bars": false,
+        "bars_observed": 77,
+        "session_open": 738.52,
+        "last_price": 736.26,
+        "session_high": 738.63,
+        "session_low": 734.55,
+        "net_move_pct": -0.306,
+        "neutral_band_pct": 0.546,
+        "band_note": "vs trailing-60d full-day sigma band; not scaled for elapsed time, partial-day reads are soft",
+        "slope_pct_per_hour": -0.053,
+        "r2": 0.61,
+        "clv": 0.419,
+        "vwap": 736.24,
+        "vwap_above_pct": 45.5,
+        "direction": "NEUTRAL",
+        "conviction": "n/a",
+        "support": 0
+      }
+    }
+  ]
+}

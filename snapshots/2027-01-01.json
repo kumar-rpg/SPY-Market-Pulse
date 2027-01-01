@@ -1,0 +1,49 @@
+{
+  "date": "2027-01-01",
+  "entries": [
+    {
+      "fired_at_et": "2027-01-01T15:45:23.425374-05:00",
+      "phase": "session",
+      "checkpoint_label": "15:45 ET checkpoint",
+      "basket": {
+        "SPY": {
+          "last": 723.07,
+          "chg_pct": -0.892
+        },
+        "QQQ": {
+          "last": 662.41,
+          "chg_pct": -1.06
+        },
+        "DIA": {
+          "last": 494.22,
+          "chg_pct": -0.928
+        },
+        "IWM": {
+          "last": 259.86,
+          "chg_pct": -0.979
+        },
+        "VIXY": {
+          "last": 17.83,
+          "chg_pct": 2.178
+        }
+      },
+      "market_composite": {
+        "direction": "DOWN",
+        "score": 0.0,
+        "note": "0/4 of SPY/QQQ/DIA/IWM positive, VIXY up"
+      },
+      "portfolio": {
+        "equity": 5573.35,
+        "cash": 5573.35,
+        "portfolio_value": 5573.35,
+        "day_change": 0.0,
+        "day_change_pct": 0.0,
+        "positions": []
+      },
+      "intraday_trend": {
+        "insufficient_bars": true,
+        "bars_observed": 0
+      }
+    }
+  ]
+}
